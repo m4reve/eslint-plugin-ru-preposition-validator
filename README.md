@@ -1,4 +1,4 @@
-# eslint-plugin-ru-typography
+# @m4reve/eslint-plugin-ru-preposition-validator
 
 ESLint плагин для проверки русской типографики в JSX коде. Предотвращает "висящие" предлоги путём автоматической вставки неразрывных пробелов.
 
@@ -14,26 +14,26 @@ ESLint плагин для проверки русской типографик�
 ## Установка
 
 ```bash
-npm install eslint-plugin-ru-typography --save-dev
+npm install @m4reve/eslint-plugin-ru-preposition-validator --save-dev
 ```
 
 или
 
 ```bash
-yarn add -D eslint-plugin-ru-typography
+yarn add -D @m4reve/eslint-plugin-ru-preposition-validator
 ```
 
 ## Использование
 
 ### Настройка ESLint
 
-Добавьте `ru-typography` в секцию plugins вашего `.eslintrc`:
+Добавьте плагин в секцию plugins вашего `.eslintrc`:
 
 ```json
 {
-  "plugins": ["ru-typography"],
+  "plugins": ["@m4reve/ru-preposition-validator"],
   "rules": {
-    "ru-typography/no-hanging-prepositions": "warn"
+    "@m4reve/ru-preposition-validator/no-hanging-prepositions": "warn"
   }
 }
 ```
@@ -42,22 +42,22 @@ yarn add -D eslint-plugin-ru-typography
 
 ```json
 {
-  "extends": ["plugin:ru-typography/recommended"]
+  "extends": ["plugin:@m4reve/ru-preposition-validator/recommended"]
 }
 ```
 
 ### Flat Config (ESLint 9+)
 
 ```js
-import ruTypography from 'eslint-plugin-ru-typography';
+import ruPrepositionValidator from '@m4reve/eslint-plugin-ru-preposition-validator';
 
 export default [
   {
     plugins: {
-      'ru-typography': ruTypography
+      '@m4reve/ru-preposition-validator': ruPrepositionValidator
     },
     rules: {
-      'ru-typography/no-hanging-prepositions': 'warn'
+      '@m4reve/ru-preposition-validator/no-hanging-prepositions': 'warn'
     }
   }
 ];
