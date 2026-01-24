@@ -1,0 +1,32 @@
+# Tests
+tests/
+coverage/
+jest.config.js
+
+# Development files
+.eslintrc.js
+.prettierrc
+.editorconfig
+
+# Documentation
+.github/
+docs/
+
+# IDE
+.vscode/
+.idea/
+
+# Git
+.git/
+.gitignore
+
+# Claude
+.claude/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary
+*.tmp
+.cache/
